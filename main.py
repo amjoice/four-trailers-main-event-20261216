@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "I set five alarms because the first four are just trailers for the main event."
+LINE = "I set five alarms: four trailers, then a main event I sleep through."
 
 
 def main() -> None:
